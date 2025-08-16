@@ -1,0 +1,1060 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoGrupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:nodoGrupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Proyecto2_CursosEnLinea.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Proyecto2_CursosEnLinea.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazGrupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazGrupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoGrupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivoGrupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminEstudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminEstudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivosP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosM.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivosM.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivosB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoCurso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivoCurso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDProfesor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamHDProfesor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDMatricula.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamHDMatricula.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDCurso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamHDCurso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDBloque.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamHDBloque.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamEstudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamEstudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaMatricula.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaMatricula.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaGrupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaGrupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Grupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Grupo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\matricula.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:matricula.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\matricula.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:matricula.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Horario.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Horario.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDBloque.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamHDBloque.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamEstudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamEstudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivosB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoCurso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivoCurso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivoGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminEstudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminEstudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDCurso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamHDCurso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDMatricula.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamHDMatricula.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDProfesor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:InterfazRamHDProfesor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosM.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivosM.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosP.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:AdminArchivosP.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Grupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Grupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Estudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Estudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Curso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Curso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Estudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Estudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoEstudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:NodoEstudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaCurso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaCurso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaEstudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaEstudiante.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaBloque.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaBloque.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaBloque.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaBloque.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaProfesor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaProfesor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\bloque.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:bloque.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaEstudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaEstudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoCurso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:nodoCurso.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaProfesor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaProfesor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaMatricula.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaMatricula.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaCurso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:listaCurso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoEstudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:NodoEstudiante.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoMatricula.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:nodoMatricula.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoProfesor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:nodoProfesor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoProfesor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:nodoProfesor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoBloque.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:NodoBloque.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoBloque.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:NodoBloque.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Profesor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Profesor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\bloque.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:bloque.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Profesor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Profesor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:nodoGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoCurso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:nodoCurso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Curso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Curso.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Horario.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F17B12B4-CE47-4E15-9D5A-1D16A4205DAC}|Proyecto2_CursosEnLinea.vcxproj|solutionrelative:Horario.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyeco 2 Pro1fin\\Proyecto2_CursosEnLinea\\nodoGrupo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "nodoGrupo.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoGrupo.cpp",
+              "RelativeDocumentMoniker": "nodoGrupo.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoGrupo.cpp",
+              "RelativeToolTip": "nodoGrupo.cpp",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-14T02:05:01.707Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminArchivosM.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosM.cpp",
+              "RelativeDocumentMoniker": "AdminArchivosM.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosM.cpp",
+              "RelativeToolTip": "AdminArchivosM.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T05:24:54.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminArchivosP.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosP.cpp",
+              "RelativeDocumentMoniker": "AdminArchivosP.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosP.cpp",
+              "RelativeToolTip": "AdminArchivosP.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T04:46:30.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminEstudiante.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminEstudiante.cpp",
+              "RelativeDocumentMoniker": "AdminEstudiante.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminEstudiante.cpp",
+              "RelativeToolTip": "AdminEstudiante.cpp",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAIwBAAAABtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T06:45:33.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InterfazGrupo.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazGrupo.cpp",
+              "RelativeDocumentMoniker": "InterfazGrupo.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazGrupo.cpp",
+              "RelativeToolTip": "InterfazGrupo.cpp",
+              "ViewState": "AQIAACIAAAAAAAAAAAAAACIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T06:51:44.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Proyecto2_CursosEnLinea.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Proyecto2_CursosEnLinea.cpp",
+              "RelativeDocumentMoniker": "Proyecto2_CursosEnLinea.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Proyecto2_CursosEnLinea.cpp",
+              "RelativeToolTip": "Proyecto2_CursosEnLinea.cpp",
+              "ViewState": "AQIAAGsBAAAAAAAAAAAYwJkBAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-09T01:46:04.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminArchivoGrupo.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoGrupo.cpp",
+              "RelativeDocumentMoniker": "AdminArchivoGrupo.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoGrupo.cpp",
+              "RelativeToolTip": "AdminArchivoGrupo.cpp",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAIwBQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T06:48:44.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminArchivosB.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosB.cpp",
+              "RelativeDocumentMoniker": "AdminArchivosB.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosB.cpp",
+              "RelativeToolTip": "AdminArchivosB.cpp",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAACUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T04:31:05.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminArchivoCurso.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoCurso.cpp",
+              "RelativeDocumentMoniker": "AdminArchivoCurso.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoCurso.cpp",
+              "RelativeToolTip": "AdminArchivoCurso.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADsAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T06:40:28.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InterfazRamHDProfesor.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDProfesor.cpp",
+              "RelativeDocumentMoniker": "InterfazRamHDProfesor.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDProfesor.cpp",
+              "RelativeToolTip": "InterfazRamHDProfesor.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T05:10:34.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InterfazRamHDMatricula.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDMatricula.cpp",
+              "RelativeDocumentMoniker": "InterfazRamHDMatricula.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDMatricula.cpp",
+              "RelativeToolTip": "InterfazRamHDMatricula.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T05:36:10.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InterfazRamHDCurso.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDCurso.cpp",
+              "RelativeDocumentMoniker": "InterfazRamHDCurso.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDCurso.cpp",
+              "RelativeToolTip": "InterfazRamHDCurso.cpp",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAYwCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T06:42:10.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InterfazRamHDBloque.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDBloque.cpp",
+              "RelativeDocumentMoniker": "InterfazRamHDBloque.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDBloque.cpp",
+              "RelativeToolTip": "InterfazRamHDBloque.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T04:27:41.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InterfazRamEstudiante.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamEstudiante.cpp",
+              "RelativeDocumentMoniker": "InterfazRamEstudiante.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamEstudiante.cpp",
+              "RelativeToolTip": "InterfazRamEstudiante.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T06:44:05.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "listaMatricula.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaMatricula.cpp",
+              "RelativeDocumentMoniker": "listaMatricula.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaMatricula.cpp",
+              "RelativeToolTip": "listaMatricula.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-10T15:38:04.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "listaGrupo.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaGrupo.cpp",
+              "RelativeDocumentMoniker": "listaGrupo.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaGrupo.cpp",
+              "RelativeToolTip": "listaGrupo.cpp",
+              "ViewState": "AQIAAHsAAAAAAAAAAADgvy4AAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-14T02:58:36.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Grupo.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Grupo.cpp",
+              "RelativeDocumentMoniker": "Grupo.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Grupo.cpp",
+              "RelativeToolTip": "Grupo.cpp",
+              "ViewState": "AQIAAF0AAAAAAAAAAAAAAF8AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-14T00:09:36.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "matricula.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\matricula.h",
+              "RelativeDocumentMoniker": "matricula.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\matricula.h",
+              "RelativeToolTip": "matricula.h",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA4AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-10T15:29:49.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "matricula.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\matricula.cpp",
+              "RelativeDocumentMoniker": "matricula.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\matricula.cpp",
+              "RelativeToolTip": "matricula.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T02:51:27.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InterfazRamEstudiante.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamEstudiante.h",
+              "RelativeDocumentMoniker": "InterfazRamEstudiante.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamEstudiante.h",
+              "RelativeToolTip": "InterfazRamEstudiante.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T06:43:10.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InterfazRamHDBloque.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDBloque.h",
+              "RelativeDocumentMoniker": "InterfazRamHDBloque.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDBloque.h",
+              "RelativeToolTip": "InterfazRamHDBloque.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T04:19:56.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "InterfazGrupo.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazGrupo.h",
+              "RelativeDocumentMoniker": "InterfazGrupo.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazGrupo.h",
+              "RelativeToolTip": "InterfazGrupo.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T06:50:34.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Horario.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Horario.h",
+              "RelativeDocumentMoniker": "Horario.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Horario.h",
+              "RelativeToolTip": "Horario.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-12T23:31:44.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminArchivosB.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosB.h",
+              "RelativeDocumentMoniker": "AdminArchivosB.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosB.h",
+              "RelativeToolTip": "AdminArchivosB.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T04:22:35.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminArchivoCurso.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoCurso.h",
+              "RelativeDocumentMoniker": "AdminArchivoCurso.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoCurso.h",
+              "RelativeToolTip": "AdminArchivoCurso.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T06:40:20.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminArchivoGrupo.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoGrupo.h",
+              "RelativeDocumentMoniker": "AdminArchivoGrupo.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivoGrupo.h",
+              "RelativeToolTip": "AdminArchivoGrupo.h",
+              "ViewState": "AQIAABEAAAAAAAAAAAAIwBUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T06:47:38.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AdminEstudiante.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminEstudiante.h",
+              "RelativeDocumentMoniker": "AdminEstudiante.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminEstudiante.h",
+              "RelativeToolTip": "AdminEstudiante.h",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAIwBcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T06:45:08.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "InterfazRamHDCurso.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDCurso.h",
+              "RelativeDocumentMoniker": "InterfazRamHDCurso.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDCurso.h",
+              "RelativeToolTip": "InterfazRamHDCurso.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T06:41:43.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InterfazRamHDMatricula.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDMatricula.h",
+              "RelativeDocumentMoniker": "InterfazRamHDMatricula.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDMatricula.h",
+              "RelativeToolTip": "InterfazRamHDMatricula.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T05:32:03.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "InterfazRamHDProfesor.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDProfesor.h",
+              "RelativeDocumentMoniker": "InterfazRamHDProfesor.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\InterfazRamHDProfesor.h",
+              "RelativeToolTip": "InterfazRamHDProfesor.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T05:04:06.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdminArchivosM.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosM.h",
+              "RelativeDocumentMoniker": "AdminArchivosM.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosM.h",
+              "RelativeToolTip": "AdminArchivosM.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T05:20:04.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AdminArchivosP.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosP.h",
+              "RelativeDocumentMoniker": "AdminArchivosP.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\AdminArchivosP.h",
+              "RelativeToolTip": "AdminArchivosP.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-11T04:42:17.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Grupo.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Grupo.h",
+              "RelativeDocumentMoniker": "Grupo.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Grupo.h",
+              "RelativeToolTip": "Grupo.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-13T20:11:19.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Estudiante.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Estudiante.cpp",
+              "RelativeDocumentMoniker": "Estudiante.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Estudiante.cpp",
+              "RelativeToolTip": "Estudiante.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-11T21:31:43.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Curso.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Curso.cpp",
+              "RelativeDocumentMoniker": "Curso.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Curso.cpp",
+              "RelativeToolTip": "Curso.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADkAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-13T03:45:11.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Estudiante.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Estudiante.h",
+              "RelativeDocumentMoniker": "Estudiante.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Estudiante.h",
+              "RelativeToolTip": "Estudiante.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-11T21:31:21.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "NodoEstudiante.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoEstudiante.cpp",
+              "RelativeDocumentMoniker": "NodoEstudiante.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoEstudiante.cpp",
+              "RelativeToolTip": "NodoEstudiante.cpp",
+              "ViewState": "AQIAAAgAAAAAAAAAAIAwwBMAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-11T21:57:07.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "listaCurso.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaCurso.cpp",
+              "RelativeDocumentMoniker": "listaCurso.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaCurso.cpp",
+              "RelativeToolTip": "listaCurso.cpp",
+              "ViewState": "AQIAAFgAAAAAAAAAAAAwwGsAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-13T19:04:24.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "listaBloque.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaBloque.h",
+              "RelativeDocumentMoniker": "listaBloque.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaBloque.h",
+              "RelativeToolTip": "listaBloque.h",
+              "ViewState": "AQIAAAgAAAAAAAAAAADwvxYAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-05T20:29:13.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "listaGrupo.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaGrupo.h",
+              "RelativeDocumentMoniker": "listaGrupo.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaGrupo.h",
+              "RelativeToolTip": "listaGrupo.h",
+              "ViewState": "AQIAAAUAAAAAAAAAAADwvw8AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-14T02:40:57.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "listaBloque.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaBloque.cpp",
+              "RelativeDocumentMoniker": "listaBloque.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaBloque.cpp",
+              "RelativeToolTip": "listaBloque.cpp",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAB8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-05T20:30:23.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "listaEstudiante.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaEstudiante.cpp",
+              "RelativeDocumentMoniker": "listaEstudiante.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaEstudiante.cpp",
+              "RelativeToolTip": "listaEstudiante.cpp",
+              "ViewState": "AQIAADoAAAAAAAAAAADgv0QAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-11T22:13:03.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "listaProfesor.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaProfesor.cpp",
+              "RelativeDocumentMoniker": "listaProfesor.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaProfesor.cpp",
+              "RelativeToolTip": "listaProfesor.cpp",
+              "ViewState": "AQIAADMAAAAAAAAAAIAwwEMAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-11T22:54:41.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "bloque.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\bloque.cpp",
+              "RelativeDocumentMoniker": "bloque.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\bloque.cpp",
+              "RelativeToolTip": "bloque.cpp",
+              "ViewState": "AQIAACQAAAAAAAAAAAAwwD0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-05T20:25:35.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "listaEstudiante.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaEstudiante.h",
+              "RelativeDocumentMoniker": "listaEstudiante.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaEstudiante.h",
+              "RelativeToolTip": "listaEstudiante.h",
+              "ViewState": "AQIAAAQAAAAAAAAAAADwvxEAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-11T22:12:52.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "listaProfesor.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaProfesor.h",
+              "RelativeDocumentMoniker": "listaProfesor.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaProfesor.h",
+              "RelativeToolTip": "listaProfesor.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-15T02:10:12.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "nodoCurso.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoCurso.cpp",
+              "RelativeDocumentMoniker": "nodoCurso.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoCurso.cpp",
+              "RelativeToolTip": "nodoCurso.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-13T18:43:20.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "listaMatricula.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaMatricula.h",
+              "RelativeDocumentMoniker": "listaMatricula.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaMatricula.h",
+              "RelativeToolTip": "listaMatricula.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-10T15:37:46.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "listaCurso.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaCurso.h",
+              "RelativeDocumentMoniker": "listaCurso.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\listaCurso.h",
+              "RelativeToolTip": "listaCurso.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-13T18:54:17.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "NodoEstudiante.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoEstudiante.h",
+              "RelativeDocumentMoniker": "NodoEstudiante.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoEstudiante.h",
+              "RelativeToolTip": "NodoEstudiante.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-11T21:56:54.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "NodoBloque.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoBloque.cpp",
+              "RelativeDocumentMoniker": "NodoBloque.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoBloque.cpp",
+              "RelativeToolTip": "NodoBloque.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-05T20:26:49.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "nodoProfesor.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoProfesor.cpp",
+              "RelativeDocumentMoniker": "nodoProfesor.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoProfesor.cpp",
+              "RelativeToolTip": "nodoProfesor.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-14T02:13:28.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "nodoMatricula.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoMatricula.h",
+              "RelativeDocumentMoniker": "nodoMatricula.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoMatricula.h",
+              "RelativeToolTip": "nodoMatricula.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-10T15:32:40.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "nodoProfesor.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoProfesor.h",
+              "RelativeDocumentMoniker": "nodoProfesor.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoProfesor.h",
+              "RelativeToolTip": "nodoProfesor.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-07T19:26:29.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "NodoBloque.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoBloque.h",
+              "RelativeDocumentMoniker": "NodoBloque.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\NodoBloque.h",
+              "RelativeToolTip": "NodoBloque.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-05T20:26:16.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Profesor.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Profesor.cpp",
+              "RelativeDocumentMoniker": "Profesor.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Profesor.cpp",
+              "RelativeToolTip": "Profesor.cpp",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAuwFMAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-13T20:07:34.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "nodoGrupo.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyeco 2 Pro1fin\\Proyecto2_CursosEnLinea\\nodoGrupo.h",
+              "RelativeDocumentMoniker": "..\\..\\Proyeco 2 Pro1fin\\Proyecto2_CursosEnLinea\\nodoGrupo.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyeco 2 Pro1fin\\Proyecto2_CursosEnLinea\\nodoGrupo.h",
+              "RelativeToolTip": "..\\..\\Proyeco 2 Pro1fin\\Proyecto2_CursosEnLinea\\nodoGrupo.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-07T19:12:03.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "bloque.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\bloque.h",
+              "RelativeDocumentMoniker": "bloque.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\bloque.h",
+              "RelativeToolTip": "bloque.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-05T20:24:48.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Profesor.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Profesor.h",
+              "RelativeDocumentMoniker": "Profesor.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Profesor.h",
+              "RelativeToolTip": "Profesor.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-22T00:50:51.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "nodoGrupo.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoGrupo.h",
+              "RelativeDocumentMoniker": "nodoGrupo.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoGrupo.h",
+              "RelativeToolTip": "nodoGrupo.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-14T01:57:41.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "nodoCurso.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoCurso.h",
+              "RelativeDocumentMoniker": "nodoCurso.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\nodoCurso.h",
+              "RelativeToolTip": "nodoCurso.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-13T18:37:27.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Curso.h",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Curso.h",
+              "RelativeDocumentMoniker": "Curso.h",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Curso.h",
+              "RelativeToolTip": "Curso.h",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAwwB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-12T23:30:06.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Horario.cpp",
+              "DocumentMoniker": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Horario.cpp",
+              "RelativeDocumentMoniker": "Horario.cpp",
+              "ToolTip": "C:\\Users\\Pau\\OneDrive\\Documentos\\Escritorio\\Proyecto2_CursosEnLinea\\Proyecto 2 actual\\Horario.cpp",
+              "RelativeToolTip": "Horario.cpp",
+              "ViewState": "AQIAACAAAAAAAAAAAAAQwCwAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-13T00:48:01.339Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
